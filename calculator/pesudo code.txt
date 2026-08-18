@@ -1,0 +1,89 @@
+**START**
+
+1. Initialize `totalIncome = 0`
+
+2. Initialize `totalExpenses = 0`
+
+3. Create an empty list called `transactions`
+
+4. Enter the total income
+
+5. IF income is less than or equal to 0 THEN
+
+   * Display "Please enter a valid income"
+   * Enter income again
+     ELSE
+   * Store income in `totalIncome`
+     END IF
+
+6. Repeat the following steps whenever the user adds a transaction:
+
+   a. Enter transaction type
+
+   * Income or Expense
+
+   b. Enter expense category
+
+   * Food
+   * Transport
+   * Shopping
+   * Bills
+   * Entertainment
+   * Others
+
+   c. Enter description
+
+   d. Enter amount
+
+   e. Enter date
+
+7. IF description is empty OR amount is less than or equal to 0 OR date is empty THEN
+
+   * Display "Please fill all fields correctly"
+     ELSE
+   * Store the transaction in the transaction list
+     END IF
+
+8. For each transaction:
+
+   * IF transaction type is "Expense"
+
+     * Add amount to `totalExpenses`
+   * END IF
+
+9. Calculate savings:
+
+   `savings = totalIncome - totalExpenses`
+
+10. IF `totalIncome > 0` THEN
+
+    * `savingPercentage = (savings / totalIncome) × 100`
+      ELSE
+    * `savingPercentage = 0`
+      END IF
+
+11. Categorize all expenses according to their category.
+
+12. Display the summary:
+
+    * Total Income
+    * Total Expenses
+    * Total Savings
+    * Savings Percentage
+    * Expenses by Category
+    * Transaction History
+
+13. IF user chooses "Delete Transaction" THEN
+
+    * Remove the selected transaction
+    * Recalculate the summary
+      END IF
+
+14. IF user wants to add another transaction THEN
+
+    * Repeat from Step 6
+      ELSE
+    * End the program
+      END IF
+
+**END**
